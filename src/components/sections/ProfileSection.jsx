@@ -24,6 +24,16 @@ function ProfileSection() {
           I'm <span className="text-oceanic">{profileData.shortName}</span>
         </h1>
         <p className="font-light text-lg lg:text-xl text-silk/85">{profileData.role}</p>
+        {profileData.location && (
+          <p className="text-xs sm:text-sm font-light text-silk/70">{profileData.location}</p>
+        )}
+        {profileData.visaNote && (
+          <div className="pt-1 flex justify-center">
+            <span className="inline-block text-[11px] sm:text-xs font-normal px-2.5 py-0.5 rounded-full border border-oceanic/40 bg-oceanic/10 text-oceanic">
+              {profileData.visaNote}
+            </span>
+          </div>
+        )}
       </div>
       <div className="flex items-center justify-center gap-3 pt-1">
         {profileData.socials.map((social) => {

@@ -1,17 +1,18 @@
 export const profileData = {
   name: 'Rai Raksa Muhamad',
   shortName: 'Rai Raksa M',
-  role: 'Backend Engineer • Open to Full-Stack Roles',
-  location: 'Bandung, Indonesia 🇮🇩',
+  role: 'Senior Backend Engineer (Go | AWS | Distributed Systems)',
+  location: 'Bandung, Indonesia • Open to Relocation to Auckland, NZ',
+  visaNote: 'Targeting NZ Accredited Employers • Tier 1 Green List Pathway',
   avatar: './assets/img/rai.jpg',
-  resumeUrl: './file/cv.pdf',
+  resumeUrl: './file/Rai_Raksa_Muhamad_CV_NZ.pdf',
   bio: [
-    "Backend Engineer based in Bandung, Indonesia 🇮🇩, with a Bachelor's degree in Informatics Engineering (S.T.) from Widyatama University and nearly a decade of software engineering experience turning complex business problems into reliable systems.",
-    'Over the years, I moved from delivering airport and enterprise platforms to building Go (Golang) backend services at Evermos, covering product discovery, payments, and settlement reconciliation. I work with PostgreSQL, MySQL, Redis, and AWS (SNS, SQS, S3), automate data ingestion with n8n, and monitor services with Grafana. Backed by full-stack experience in Laravel, ReactJS, and Next.js, I also build frontends with AI-assisted development (Claude Code, Antigravity), and I am open to full-stack roles.',
+    "Senior Backend Engineer with 9+ years of software engineering experience and 4+ years specialising in building idiomatic Go (Golang) backend services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. Based in Bandung, Indonesia (S.T. Informatics Engineering, Widyatama University) and open to relocating to Auckland, New Zealand under the Tier 1 Green List pathway.",
+    'Proven track record in payment integrations, event-driven transaction processing, and automated financial reconciliation across e-commerce, fintech/crowdfunding, and aviation operations—including building Evermos’s Settlement Reconciliation Service from scratch to cut manual finance reconciliation from a full day to under 1 hour. A pragmatic engineer who prefers clean, lightweight Go architectures over heavy frameworks, backed by full-stack experience in TypeScript, ReactJS, Next.js, and Laravel alongside AI-assisted development tools (Claude Code, Antigravity).',
   ],
   stats: [
-    { value: '11+', description: 'Years total experience' },
     { value: '9+', description: 'Years in software' },
+    { value: '4+', description: 'Years in Go & AWS' },
     { value: '15+', description: 'Projects completed' },
     { value: '5', description: 'Companies worked' },
   ],
@@ -45,49 +46,42 @@ export const profileData = {
 
 export const skillsData = [
   {
-    category: 'Languages & Frameworks',
+    category: 'Primary (Production)',
     data: [
-      { name: 'Golang' },
-      { name: 'PHP / Laravel' },
-      { name: 'CodeIgniter' },
-      { name: 'ReactJS' },
-      { name: 'Next.js' },
-      { name: 'TailwindCSS' },
-      { name: 'GraphQL' },
-    ],
-  },
-  {
-    category: 'Databases & Messaging',
-    data: [
+      { name: 'Golang (Idiomatic)' },
       { name: 'PostgreSQL' },
       { name: 'MySQL' },
       { name: 'Redis' },
       { name: 'AWS SNS' },
       { name: 'AWS SQS' },
-    ],
-  },
-  {
-    category: 'Cloud & Observability',
-    data: [
       { name: 'AWS S3' },
+      { name: 'RESTful APIs' },
+      { name: 'GraphQL' },
       { name: 'Grafana (Logging & Alerting)' },
-      { name: 'Google Chat Alerts' },
-      { name: 'Git' },
       { name: 'Linux CLI' },
+      { name: 'Git' },
     ],
   },
   {
-    category: 'Payments & Integrations',
+    category: 'Integrations & Payments',
     data: [
       { name: 'Midtrans' },
-      { name: 'Bank API' },
-      { name: 'Cron Jobs' },
-      { name: 'Web Scraping' },
+      { name: 'Bank APIs' },
+      { name: 'Settlement Reconciliation' },
+      { name: 'Cron-Based Mutation Polling' },
+      { name: 'Event-Driven Workflows' },
     ],
   },
   {
-    category: 'AI & Automation',
+    category: 'Secondary / Supporting',
     data: [
+      { name: 'TypeScript' },
+      { name: 'ReactJS' },
+      { name: 'Next.js' },
+      { name: 'PHP / Laravel' },
+      { name: 'CodeIgniter' },
+      { name: 'Yii' },
+      { name: 'TailwindCSS' },
       { name: 'n8n' },
       { name: 'AI-Assisted Development (Claude Code, Antigravity)' },
     ],
@@ -99,16 +93,22 @@ export const experiencesData = [
     name: 'PT Setiap Hari Dipakai (Evermos)',
     data: [
       {
-        year: '2022 - Present',
+        year: 'Nov 2022 - Nov 2026',
         position: 'Backend Engineer',
         description:
-          'Build Go backend services across product discovery, payments, and settlement reconciliation. Monitor services with Grafana, investigating error logs and alerting to Google Chat. Also deliver frontend work (Next.js) using AI-assisted development when needed.',
+          'Built idiomatic Go backend services across automated financial reconciliation (built from scratch, cutting manual reconciliation from a full day to under 1 hour), NuBi → UFT off-app order ingestion and async AWS SNS/SQS invoice processing (eliminating >1-minute timeouts and OOM restarts on 70K-row batches), payment integrations (Midtrans & direct bank API transfers via AWS SNS/SQS & Redis), and GraphQL product discovery. Monitored services with Grafana alerting to Google Chat and delivered Next.js reconciliation dashboard views using AI-assisted tooling.',
       },
     ],
   },
   {
     name: 'PT Hasil Sukses Indonesia (Halosis)',
     data: [
+      {
+        year: '2022',
+        position: 'Web Development Team Lead',
+        description:
+          "Collaborated directly with the CEO and CIO to lead the web development team in developing and maintaining Halosis's multi-tenant e-commerce and retail platforms using Laravel, Yii, TailwindCSS, and MySQL.",
+      },
       {
         year: '2020 - 2022',
         position: 'Fullstack PHP Developer',
@@ -174,40 +174,56 @@ export const educationData = [
 
 export const portfolioHighlightsData = [
   {
-    name: 'Product Discovery Service',
+    name: 'Settlement Reconciliation Service',
+    year: 'Nov 2022 - Nov 2026',
     type: 'company',
     context: 'Evermos',
     description:
-      'Backend service that receives user product-search requests and forwards them over GraphQL to the Elasticsearch-based Search Service, returning relevant product results to the customer.',
-    technologies: ['Golang', 'GraphQL'],
+      'Built from scratch in Go to reconcile internal orders with payment gateway settlements—cutting manual finance reconciliation time from a full day to under 1 hour.',
+    points: [
+      'Multi-source ingestion: settlement data is scraped daily from gateway dashboards, pulled over API, or crawled from settlement emails via n8n workflows, archived in AWS S3, and ingested with idempotent upserts.',
+      'Automatic matching: settlement records are linked to orders by internal order code and external reference number with statuses: Open, Settled, Orphan, and Need Review.',
+      'Finance review & settlement validation: supports finance review for Need Review items, sums reconciled amounts per settlement ID, and validates totals against bank mutations for accounting sync.',
+      'Dashboard: built frontend views of the reconciliation dashboard in Next.js using AI-assisted development (Claude Code, Antigravity) when needed.',
+    ],
+    technologies: ['Golang', 'Next.js', 'n8n', 'AWS S3', 'REST API', 'Web Scraping'],
+  },
+  {
+    name: 'NuBi → UFT Integration & Async Invoice Pipeline',
+    year: 'Nov 2022 - Nov 2026',
+    type: 'company',
+    context: 'Evermos',
+    description:
+      'Go + PostgreSQL service ingesting off-app business spreadsheets (up to 70K rows/file) and syncing normalised order data into UFT, redesigned onto an async AWS SNS/SQS worker pipeline to eliminate >1-minute HTTP timeouts and OOM restarts.',
+    points: [
+      'Schema normalisation & decoupling: classifies uploaded spreadsheets by filename, validates mandatory financial fields required by UFT while isolating flexible initiative-specific metadata in NuBi PostgreSQL, and syncs validated orders via upload or background workers.',
+      'Async invoice state machine: replaced blocking synchronous bulk invoice creation with an event-driven AWS SNS/SQS worker pipeline (Pending → Creating → Draft), eliminating >1-minute timeouts and OOM service restarts on up to 70K-row batches.',
+      'Finance visibility: surfaced already-crawled bank mutations directly inside the UFT dashboard so finance verifies manual bank transfers by invoice amount and date without logging into bank portals.',
+    ],
+    technologies: ['Golang', 'PostgreSQL', 'AWS SNS', 'AWS SQS', 'REST API'],
   },
   {
     name: 'Payment Service',
+    year: 'Nov 2022 - Nov 2026',
     type: 'company',
     context: 'Evermos',
     description:
-      'Contributed to the payment backend that serves available payment methods, creates payments for checked-out orders, and marks them paid so the Order Service can update the order.',
+      'Integrated Midtrans and direct bank API transfers for order checkouts, publishing reliable order-paid events over AWS SNS/SQS with Redis support.',
     points: [
       'Midtrans integration: added a new payment method through the Midtrans payment gateway, reusing the existing callback flow.',
-      'Direct bank transfer: added a payment method that connects to the bank over API with no payment gateway, to reduce payment gateway fees. A configurable cron job fetches bank mutations and matches them to orders by unique order code; a match marks the payment as paid.',
-      'Order-paid event: once a payment is validated as paid, the service publishes a notification over AWS SNS/SQS to the Order Service, for both payment methods.',
+      'Direct bank transfer: built a payment method connecting directly to bank APIs without a gateway to reduce fees, using a configurable cron job to poll bank mutations and match orders by unique order code.',
+      'Event-driven order updates: published validated order-paid notifications reliably over AWS SNS/SQS to the Order Service with Redis caching/locking support.',
     ],
     technologies: ['Golang', 'Midtrans', 'Bank API', 'Cron Jobs', 'AWS SNS', 'AWS SQS', 'Redis'],
   },
   {
-    name: 'Reconciliation Service',
+    name: 'Product Discovery Service',
+    year: 'Nov 2022 - Nov 2026',
     type: 'company',
     context: 'Evermos',
     description:
-      'Backend service, mostly built from the start in the reconciliation team, that reconciles internal orders with payment gateway settlement data and takes finance from review to accounting-ready records.',
-    points: [
-      'Multi-source ingestion: settlement data is scraped daily from gateway dashboards, pulled over API, or crawled from settlement emails, all collected by n8n workflows. Source files and reports are archived in AWS S3, and ingestion uses upserts so re-ingesting is safe.',
-      'Automatic matching: settlement records are linked to orders by order code (internal) and reference number (external). Statuses: Open, Settled, Orphan (settlement arrived late), and Need Review (amounts differ).',
-      'Finance review: finance reviews the list, decides the reconciled amount for Need Review items, and marks records as Reconciled.',
-      'Settlement validation: a worker sums reconciled amounts per settlement ID and compares the total with the gateway transfer in the bank mutation (from the shared bank crawler or email via n8n). A match marks the settlement Completed and ready for accounting sync.',
-      'Dashboard: reconciliation grouped by settlement ID. When the frontend engineer was busy, I built frontend parts of the dashboard myself in Next.js using AI-assisted development (Claude Code, Antigravity).',
-    ],
-    technologies: ['Golang', 'Next.js', 'n8n', 'AWS S3', 'REST API', 'Web Scraping'],
+      'Maintained Go + GraphQL product-search endpoints backed by Elasticsearch and implemented keyword typo/search correction, helping users reach relevant catalog results from misspelled queries instead of hitting zero-result dead ends.',
+    technologies: ['Golang', 'GraphQL'],
   },
 ];
 

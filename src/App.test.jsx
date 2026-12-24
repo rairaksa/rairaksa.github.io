@@ -6,13 +6,14 @@ describe('App', () => {
   it('renders portfolio owner name, skills, experience, and backend highlights', () => {
     render(<App />);
     expect(screen.getAllByText(/Rai Raksa M/i).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/Backend Engineer/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Senior Backend Engineer/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Auckland, NZ/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Evermos/i).length).toBeGreaterThan(0);
-    expect(screen.getByText(/Languages & Frameworks/i)).toBeInTheDocument();
-    expect(screen.getByText(/Databases & Messaging/i)).toBeInTheDocument();
-    expect(screen.getByText(/Cloud & Observability/i)).toBeInTheDocument();
-    expect(screen.getByText(/AI & Automation/i)).toBeInTheDocument();
-    expect(screen.getByText(/Product Discovery Service/i)).toBeInTheDocument();
+    expect(screen.getByText(/Primary \(Production\)/i)).toBeInTheDocument();
+    expect(screen.getByText(/Integrations & Payments/i)).toBeInTheDocument();
+    expect(screen.getByText(/Secondary \/ Supporting/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/Settlement Reconciliation Service/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Async Invoice Pipeline/i).length).toBeGreaterThan(0);
   });
 
   it('filters portfolio between Company / Enterprise and Freelance & Independent tabs', () => {
@@ -45,7 +46,7 @@ describe('App', () => {
     render(<App />);
     expect(screen.getByRole('link', { name: /Download CV/i })).toHaveAttribute(
       'href',
-      './file/cv.pdf'
+      './file/Rai_Raksa_Muhamad_CV_NZ.pdf'
     );
     expect(screen.getByRole('link', { name: /Contact Me/i })).toHaveAttribute(
       'href',

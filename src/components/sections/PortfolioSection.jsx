@@ -73,7 +73,7 @@ function PortfolioSection() {
       {filteredHighlights.length > 0 && (
         <div className="flex flex-col gap-3">
           <h3 className="text-xs uppercase tracking-wider text-oceanic text-left font-medium">
-            Featured Backend Projects at Evermos (2022 - Present)
+            Featured Backend Projects at Evermos (Nov 2022 - Nov 2026)
           </h3>
           {filteredHighlights.map((item) => (
             <article
