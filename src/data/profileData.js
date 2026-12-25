@@ -5,7 +5,7 @@ export const profileData = {
   location: 'Bandung, Indonesia • Open to Relocation to Auckland, NZ',
   visaNote: 'Targeting NZ Accredited Employers • Tier 1 Green List Pathway',
   avatar: './assets/img/rai.jpg',
-  resumeUrl: './file/Rai_Raksa_Muhamad_CV_NZ.pdf',
+  resumeUrl: './file/Rai_Raksa_Backend_Engineer_CV.pdf',
   bio: [
     "Backend Software Engineer with 9+ years of software engineering experience and 4+ years specialising in building idiomatic Go (Golang) backend services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. Based in Bandung, Indonesia (S.T. Informatics Engineering, Widyatama University) and open to relocating to Auckland, New Zealand under the Tier 1 Green List pathway.",
     'Proven track record in payment integrations, event-driven transaction processing, and automated financial reconciliation across e-commerce, fintech/crowdfunding, and aviation operations—including building Evermos’s Settlement Reconciliation Service from scratch to cut manual finance reconciliation from a full day to under 1 hour. A pragmatic engineer who prefers clean, lightweight Go architectures over heavy frameworks, backed by full-stack experience in TypeScript, ReactJS, Next.js, and Laravel alongside AI-assisted development tools (Claude Code, Antigravity).',

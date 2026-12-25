@@ -46,7 +46,7 @@ describe('App', () => {
     render(<App />);
     expect(screen.getByRole('link', { name: /Download CV/i })).toHaveAttribute(
       'href',
-      './file/Rai_Raksa_Muhamad_CV_NZ.pdf'
+      './file/Rai_Raksa_Backend_Engineer_CV.pdf'
     );
     expect(screen.getByRole('link', { name: /Contact Me/i })).toHaveAttribute(
       'href',
