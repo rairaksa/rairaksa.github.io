@@ -66,7 +66,9 @@ export const skillsData = [
     category: 'Integrations & Payments',
     data: [
       { name: 'Midtrans' },
+      { name: 'Xendit' },
       { name: 'Bank APIs' },
+      { name: 'Biteship' },
       { name: 'Settlement Reconciliation' },
       { name: 'Cron-Based Mutation Polling' },
       { name: 'Event-Driven Workflows' },
@@ -107,13 +109,13 @@ export const experiencesData = [
         year: '2022',
         position: 'Web Development Team Lead',
         description:
-          "Collaborated directly with the CEO and CIO to lead the web development team in developing and maintaining Halosis's multi-tenant e-commerce and retail platforms using Laravel, Yii, TailwindCSS, and MySQL.",
+          "Promoted from Fullstack PHP Developer to serve as the direct engineering liaison with the CEO and CIO—guiding the web development team to deliver features, maintain production reliability, and meet release goals across Halosis's multi-tenant e-commerce platform (halosis.co.id).",
       },
       {
         year: '2020 - 2022',
         position: 'Fullstack PHP Developer',
         description:
-          'Engineered multi-tenant social commerce platforms and retail management web applications using Laravel, Yii, TailwindCSS, and MySQL.',
+          'Developed and maintained Halosis Central (halosis.co.id), a multi-tenant e-commerce platform for mid-to-upper-tier businesses with unified product, order, checkout, and shipping flows, customizable storefronts, and subdomain/custom-domain routing (brand.halosis.co.id / brand.com), integrating Xendit payments and Biteship multi-courier shipping—plus supporting work on Halo Retail (Laravel, Yii, TailwindCSS, MySQL).',
       },
     ],
   },
@@ -279,7 +281,7 @@ export const portfolioProjectsData = [
     context: 'Halosis',
     thumbnail: 'assets/portfolio/2021-central.jpg',
     description:
-      'Multi-tenant e-commerce builder featuring customizable storefront templates and custom domains.',
+      'Multi-tenant e-commerce platform (halosis.co.id) for mid-to-upper-tier businesses with unified product, order, checkout, and shipping flows, customizable storefronts, subdomain/custom-domain routing, Xendit payments, and Biteship multi-courier logistics.',
     technologies: ['Laravel', 'TailwindCSS', 'Bootstrap', 'MySQL'],
   },
   {
