@@ -6,7 +6,7 @@ describe('App', () => {
   it('renders portfolio owner name, skills, experience, and backend highlights', () => {
     render(<App />);
     expect(screen.getAllByText(/Rai Raksa M/i).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/Senior Backend Engineer/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Backend Software Engineer/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Auckland, NZ/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Evermos/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/Primary \(Production\)/i)).toBeInTheDocument();

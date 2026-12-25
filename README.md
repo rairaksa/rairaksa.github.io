@@ -1,6 +1,6 @@
 # Rai Raksa Muhamad — Personal Portfolio (`rairaksa.github.io`)
 
-Personal portfolio and resume web application for **Rai Raksa Muhamad** — **Senior Backend Engineer (Go | AWS | Distributed Systems)**, open to relocation to **Auckland, New Zealand** (Tier 1 Green List pathway), built with **React 19**, **Vite 6**, **TailwindCSS 3**, and **Swiper**.
+Personal portfolio and resume web application for **Rai Raksa Muhamad** — **Backend Software Engineer (Go | AWS | Distributed Systems)**, open to relocation to **Auckland, New Zealand** (Tier 1 Green List pathway), built with **React 19**, **Vite 6**, **TailwindCSS 3**, and **Swiper**.
 
 - **Live Website:** [https://rairaksa.github.io](https://rairaksa.github.io)
 - **Downloadable NZ-Standard Resume (2-Page ATS PDF):** [`/file/Rai_Raksa_Muhamad_CV_NZ.pdf`](https://rairaksa.github.io/file/Rai_Raksa_Muhamad_CV_NZ.pdf)
