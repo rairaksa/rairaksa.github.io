@@ -115,7 +115,7 @@ export const experiencesData = [
         year: '2020 - 2022',
         position: 'Fullstack PHP Developer',
         description:
-          'Developed and maintained Halosis Central (halosis.co.id), a multi-tenant e-commerce platform for mid-to-upper-tier businesses with unified product, order, checkout, and shipping flows, customizable storefronts, and subdomain/custom-domain routing (brand.halosis.co.id / brand.com). Built a self-service merchant onboarding flow removing manual storefront provisioning by internal admin/CS teams, and integrated Xendit payments and Biteship multi-courier shipping—plus supporting work on Halo Retail (Laravel, Yii, TailwindCSS, MySQL).',
+          'Developed and maintained Halosis Central (halosis.co.id), a multi-tenant e-commerce platform for mid-to-upper-tier businesses with unified product, order, checkout, and shipping flows and subdomain/custom-domain routing (brand.halosis.co.id / brand.com). Built a self-service merchant onboarding flow eliminating manual admin/CS provisioning, modernised storefront theming by migrating from Bootstrap to TailwindCSS on the existing Laravel Blade stack for faster UI/UX customisation, and integrated Xendit payments and Biteship multi-courier shipping—plus supporting work on Halo Retail (Laravel, Yii, MySQL).',
       },
     ],
   },
@@ -281,7 +281,7 @@ export const portfolioProjectsData = [
     context: 'Halosis',
     thumbnail: 'assets/portfolio/2021-central.jpg',
     description:
-      'Multi-tenant e-commerce platform (halosis.co.id) for mid-to-upper-tier businesses featuring self-service merchant storefront onboarding (replacing manual admin/CS provisioning), unified product/order/checkout/shipping flows, customizable storefronts, subdomain/custom-domain routing, Xendit payments, and Biteship multi-courier logistics.',
+      'Multi-tenant e-commerce platform (halosis.co.id) for mid-to-upper-tier businesses featuring self-service merchant storefront onboarding (replacing manual admin/CS provisioning), customizable themes modernised from Bootstrap to TailwindCSS on Laravel Blade, unified product/order/checkout/shipping flows, subdomain/custom-domain routing, Xendit payments, and Biteship multi-courier logistics.',
     technologies: ['Laravel', 'TailwindCSS', 'Bootstrap', 'MySQL'],
   },
   {
