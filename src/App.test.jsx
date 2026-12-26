@@ -7,8 +7,9 @@ describe('App', () => {
     render(<App />);
     expect(screen.getAllByText(/Rai Raksa M/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Backend Software Engineer/i).length).toBeGreaterThan(0);
-    expect(screen.getByText(/Years as Backend Engineer \(Golang\)/i)).toBeInTheDocument();
-    expect(screen.getByText(/Years in Software Engineering/i)).toBeInTheDocument();
+    expect(screen.getByText(/4\+ years as a Backend Engineer \(Golang\)/i)).toBeInTheDocument();
+    expect(screen.getByText(/^Years as Backend Engineer \(Golang\)$/i)).toBeInTheDocument();
+    expect(screen.getByText(/^Years in Software Engineering$/i)).toBeInTheDocument();
     expect(screen.getAllByText(/Auckland, NZ/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Evermos/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/Primary \(Production\)/i)).toBeInTheDocument();
