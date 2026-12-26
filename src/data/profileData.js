@@ -11,8 +11,8 @@ export const profileData = {
     'Proven track record in payment integrations, event-driven transaction processing, and automated financial reconciliation across e-commerce, fintech/crowdfunding, and aviation operations—including building Evermos’s Settlement Reconciliation Service from scratch to cut manual finance reconciliation from a full day to under 1 hour. A pragmatic engineer who prefers clean, lightweight Go architectures over heavy frameworks, backed by full-stack experience in TypeScript, ReactJS, Next.js, and Laravel alongside AI-assisted development tools (Claude Code, Antigravity).',
   ],
   stats: [
-    { value: '9+', description: 'Years in software' },
-    { value: '4+', description: 'Years in Go & AWS' },
+    { value: '4+', description: 'Years as Backend Engineer (Golang)' },
+    { value: '9+', description: 'Years in Software Engineering' },
     { value: '15+', description: 'Projects completed' },
     { value: '5', description: 'Companies worked' },
   ],
