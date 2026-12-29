@@ -2,12 +2,12 @@ export const profileData = {
   name: 'Rai Raksa Muhamad',
   shortName: 'Rai Raksa M',
   role: 'Backend Software Engineer (Go | AWS | Distributed Systems)',
-  location: 'Bandung, Indonesia • Open to Relocation to New Zealand (Auckland preferred, open to all NZ)',
-  visaNote: 'Targeting NZ Accredited Employers • Tier 1 Green List Pathway',
+  location: 'Bandung, Indonesia • Open to Relocation: New Zealand (Auckland preferred, open to all NZ regions) & Japan',
+  visaNote: 'Open to NZ Accredited Employers (Tier 1 Green List) & Japan Work Visa Sponsorship',
   avatar: './assets/img/rai.jpg',
   resumeUrl: './file/Rai_Raksa_Backend_Engineer_CV.pdf',
   bio: [
-    "Software Engineer with 4+ years as a Backend Engineer (Golang) and 9+ years in software engineering, building idiomatic Go backend services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. Based in Bandung, Indonesia (BSc in Informatics Engineering, Widyatama University) and open to relocating to New Zealand (Auckland preferred, open to all NZ regions) under the Tier 1 Green List pathway.",
+    "Software Engineer with 4+ years as a Backend Engineer (Golang) and 9+ years in software engineering, building idiomatic Go backend services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. Based in Bandung, Indonesia (BSc in Informatics Engineering, Widyatama University) and open to relocating to New Zealand (Auckland preferred, open to all NZ regions — Tier 1 Green List pathway) or Japan (Engineer visa sponsorship).",
     'Proven track record in payment integrations, event-driven transaction processing, and automated financial reconciliation across e-commerce, fintech/crowdfunding, and aviation operations—including building Evermos’s Settlement Reconciliation Service from scratch to cut manual finance reconciliation from a full day to under 1 hour. A pragmatic engineer who prefers clean, lightweight Go architectures over heavy frameworks, backed by full-stack experience in TypeScript, ReactJS, Next.js, and Laravel alongside AI-assisted development tools (Claude Code, Antigravity).',
   ],
   stats: [
