@@ -52,6 +52,11 @@ describe('App', () => {
       'href',
       './file/Rai_Raksa_Backend_Engineer_CV.pdf'
     );
+    const coverLetterLinks = screen.getAllByRole('link', { name: /Cover Letter/i });
+    expect(coverLetterLinks.length).toBeGreaterThanOrEqual(2);
+    coverLetterLinks.forEach((link) => {
+      expect(link).toHaveAttribute('href', './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf');
+    });
     expect(screen.getByRole('link', { name: /Contact Me/i })).toHaveAttribute(
       'href',
       'mailto:rairaksa7@gmail.com'
