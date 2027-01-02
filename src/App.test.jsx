@@ -10,8 +10,9 @@ describe('App', () => {
     expect(screen.getByText(/4\+ years as a Backend Engineer \(Golang\)/i)).toBeInTheDocument();
     expect(screen.getByText(/^Years as Backend Engineer \(Golang\)$/i)).toBeInTheDocument();
     expect(screen.getByText(/^Years in Software Engineering$/i)).toBeInTheDocument();
-    expect(screen.getAllByText(/New Zealand \(Auckland preferred, open to all NZ regions\)/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/New Zealand \(Auckland preferred/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Japan/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/Germany/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Evermos/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/Primary \(Production\)/i)).toBeInTheDocument();
     expect(screen.getByText(/Integrations & Payments/i)).toBeInTheDocument();
