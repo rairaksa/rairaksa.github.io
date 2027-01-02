@@ -51,12 +51,12 @@ describe('App', () => {
     render(<App />);
     expect(screen.getByRole('link', { name: /Download CV/i })).toHaveAttribute(
       'href',
-      './file/Rai_Raksa_Backend_Engineer_CV.pdf?v=20270102'
+      './file/Rai_Raksa_Backend_Engineer_CV.pdf?v=20270103'
     );
     const coverLetterLinks = screen.getAllByRole('link', { name: /Cover Letter/i });
     expect(coverLetterLinks.length).toBeGreaterThanOrEqual(2);
     coverLetterLinks.forEach((link) => {
-      expect(link).toHaveAttribute('href', './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf?v=20270102');
+      expect(link).toHaveAttribute('href', './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf?v=20270103');
     });
     expect(screen.getByRole('link', { name: /Contact Me/i })).toHaveAttribute(
       'href',

@@ -5,11 +5,11 @@ export const profileData = {
   location: 'Bandung, Indonesia • Open to Relocation: New Zealand (Auckland preferred, all NZ regions), Japan & Germany',
   visaNote: 'Open to NZ Accredited Employers (Tier 1 Green List), Japan Engineer Visa & Germany EU Blue Card',
   avatar: './assets/img/rai.jpg',
-  resumeUrl: './file/Rai_Raksa_Backend_Engineer_CV.pdf?v=20270102',
-  coverLetterUrl: './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf?v=20270102',
+  resumeUrl: './file/Rai_Raksa_Backend_Engineer_CV.pdf?v=20270103',
+  coverLetterUrl: './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf?v=20270103',
   bio: [
-    "Software Engineer with 4+ years as a Backend Engineer (Golang) and 9+ years in software engineering, building idiomatic Go backend services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. Based in Bandung, Indonesia (BSc in Informatics Engineering, Widyatama University) and open to relocating to New Zealand (Auckland preferred, open to all NZ regions, Tier 1 Green List pathway), Japan (Engineer visa sponsorship), or Germany (EU Blue Card sponsorship).",
-    'Proven track record in payment integrations, event-driven transaction processing, and automated financial reconciliation across e-commerce, fintech/crowdfunding, and aviation operations—including building Evermos’s Settlement Reconciliation Service from scratch to cut manual finance reconciliation from a full day to under 1 hour. A pragmatic engineer who prefers clean, lightweight Go architectures over heavy frameworks, backed by full-stack experience in TypeScript, ReactJS, Next.js, and Laravel alongside AI-assisted development tools (Claude Code, Antigravity).',
+    "I've spent 9+ years in software engineering, including 4+ years as a Backend Engineer (Golang) writing Go services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. I prefer plain, readable Go over heavy abstractions because production bugs are hard enough to trace without fighting a framework. Based in Bandung, Indonesia with a BSc in Informatics Engineering from Widyatama University, I'm open to relocating to New Zealand (Auckland preferred, open to all NZ regions via the Tier 1 Green List pathway), Japan (Engineer visa sponsorship), or Germany (EU Blue Card sponsorship).",
+    "Most of my recent work sits where money moves between systems: payment gateways, bank mutation polling, async worker queues, and settlement checks. At Evermos, finance used to spend a full workday matching gateway payouts by hand; I built the Go settlement service mostly from scratch and cut that routine to under an hour. I don't stay strictly in the backend, either. When a product needs UI or PHP work, I jump into TypeScript, ReactJS, Next.js, or Laravel, using Claude Code and Antigravity for scaffolding and refactoring.",
   ],
   stats: [
     { value: '4+', description: 'Years as Backend Engineer (Golang)' },
@@ -99,7 +99,7 @@ export const experiencesData = [
         year: 'Nov 2022 - Nov 2026',
         position: 'Backend Engineer',
         description:
-          'Built idiomatic Go backend services across automated financial reconciliation (built from scratch, cutting manual reconciliation from a full day to under 1 hour), NuBi → UFT off-app order ingestion and async AWS SNS/SQS invoice processing (eliminating >1-minute timeouts and OOM restarts on 70K-row batches), payment integrations (Midtrans & direct bank API transfers via AWS SNS/SQS & Redis), and GraphQL product discovery. Monitored services with Grafana alerting to Google Chat and delivered Next.js reconciliation dashboard views using AI-assisted tooling.',
+          "Built Go backend services for payments, order ingestion, product search, and financial reconciliation. The biggest lift was building the Settlement Reconciliation Service mostly from scratch, cutting finance's daily manual check from a full workday to under an hour. I also handled the NuBi to UFT integration for 70K-row off-app spreadsheets and rewrote blocking invoice generation into an async AWS SNS/SQS pipeline to stop >1-minute HTTP timeouts and OOM restarts. Alongside Midtrans, direct bank API polling (AWS SNS/SQS, Redis), and Elasticsearch typo correction on GraphQL product search, I wired Grafana error alerts into Google Chat and built Next.js dashboard views when frontend bandwidth was tight.",
       },
     ],
   },
@@ -110,13 +110,13 @@ export const experiencesData = [
         year: '2022',
         position: 'Web Development Team Lead',
         description:
-          "Promoted from Fullstack PHP Developer to serve as the direct engineering liaison with the CEO and CIO—guiding the web development team to deliver features, maintain production reliability, and meet release goals across Halosis's multi-tenant e-commerce platform (halosis.co.id).",
+          'Stepped up from Fullstack PHP Developer to work directly with the CEO and CIO on product scope and release priorities, running day-to-day delivery for the web team maintaining halosis.co.id.',
       },
       {
         year: '2020 - 2022',
         position: 'Fullstack PHP Developer',
         description:
-          'Developed and maintained Halosis Central (halosis.co.id), a multi-tenant e-commerce platform for mid-to-upper-tier businesses with unified product, order, checkout, and shipping flows and subdomain/custom-domain routing (brand.halosis.co.id / brand.com). Built a self-service merchant onboarding flow eliminating manual admin/CS provisioning, modernised storefront theming by migrating from Bootstrap to TailwindCSS on the existing Laravel Blade stack for faster UI/UX customisation, and integrated Xendit payments and Biteship multi-courier shipping—plus supporting work on Halo Retail (Laravel, Yii, MySQL).',
+          'Worked primarily on Halosis Central (halosis.co.id), a multi-tenant e-commerce builder for mid-to-upper-tier businesses supporting shared product, order, checkout, and shipping flows plus subdomain or custom-domain routing (brand.halosis.co.id and brand.com), with supporting work on Halo Retail in Laravel, Yii, and MySQL. Built self-service merchant onboarding so store owners could register storefronts on their own instead of waiting on internal admin or CS staff. When new UI/UX storefront designs became painful to build on Bootstrap, we kept Laravel Blade and swapped Bootstrap out for TailwindCSS to make custom theming much faster; I also integrated Xendit payments and Biteship multi-courier shipping.',
       },
     ],
   },
@@ -127,13 +127,13 @@ export const experiencesData = [
         year: '2020',
         position: 'Manager of ICT Area Management',
         description:
-          'Spearheaded airport ICT operations, mission-critical system reliability, and cross-functional infrastructure governance at Kertajati International Airport.',
+          'Managed airport ICT operations and daily infrastructure reliability at Kertajati International Airport, coordinating across internal teams to keep operational systems running.',
       },
       {
         year: '2017 - 2020',
         position: 'System Development',
         description:
-          'Architected and delivered core airport enterprise platforms—including the Operational Dashboard, E-Procurement, and Security Access Control systems.',
+          'Built internal airport web applications at Kertajati International Airport, including the Operational Dashboard, E-Procurement portal, and Security Access Control system.',
       },
     ],
   },
@@ -144,7 +144,7 @@ export const experiencesData = [
         year: '2014 - 2016',
         position: 'IT Staff',
         description:
-          'Administered research center IT infrastructure and developed web platforms for academic quality assurance and institutional accreditation.',
+          'Maintained research centre IT infrastructure and built web applications for academic quality assurance and accreditation tracking.',
       },
     ],
   },
@@ -155,7 +155,7 @@ export const experiencesData = [
         year: '2012 - 2013',
         position: 'Wireless Engineer',
         description:
-          'Deployed, optimized, and maintained enterprise wireless networks and high-availability connectivity infrastructure.',
+          'Installed and maintained enterprise wireless networks and client connectivity.',
       },
     ],
   },
@@ -163,13 +163,13 @@ export const experiencesData = [
 
 export const educationData = [
   {
-    name: 'Widyatama University — Bandung',
+    name: 'Widyatama University, Bandung',
     data: [
       {
         year: '2013 - 2017',
         position: 'Bachelor of Science (BSc) in Informatics Engineering (S.T.)',
         description:
-          'Focused on software engineering, algorithms, relational database design, and distributed systems architecture.',
+          'Studied software engineering, algorithms, relational databases, and distributed systems.',
       },
     ],
   },
@@ -182,26 +182,26 @@ export const portfolioHighlightsData = [
     type: 'company',
     context: 'Evermos',
     description:
-      'Built from scratch in Go to reconcile internal orders with payment gateway settlements—cutting manual finance reconciliation time from a full day to under 1 hour.',
+      'Before this Go service existed, finance spent an entire workday checking gateway settlements against internal orders by hand. Building it mostly from scratch brought that down to under an hour.',
     points: [
-      'Multi-source ingestion: settlement data is scraped daily from gateway dashboards, pulled over API, or crawled from settlement emails via n8n workflows, archived in AWS S3, and ingested with idempotent upserts.',
-      'Automatic matching: settlement records are linked to orders by internal order code and external reference number with statuses: Open, Settled, Orphan, and Need Review.',
-      'Finance review & settlement validation: supports finance review for Need Review items, sums reconciled amounts per settlement ID, and validates totals against bank mutations for accounting sync.',
-      'Dashboard: built frontend views of the reconciliation dashboard in Next.js using AI-assisted development (Claude Code, Antigravity) when needed.',
+      'Multi-source ingestion: daily jobs scrape gateway dashboards, pull partner APIs, and parse settlement emails via n8n workflows, archiving raw files in AWS S3 before running idempotent upserts.',
+      'Order matching: links settlement rows to internal orders by order code and external reference, tagging each item as Open, Settled, Orphan, or Need Review.',
+      'Bank validation: lets finance resolve Need Review discrepancies, sums reconciled totals per settlement ID, and checks those figures against bank mutations prior to accounting sync.',
+      'Dashboard: wrote frontend views in Next.js (with Claude Code and Antigravity) whenever the UI team lacked capacity.',
     ],
     technologies: ['Golang', 'Next.js', 'n8n', 'AWS S3', 'REST API', 'Web Scraping'],
   },
   {
-    name: 'NuBi → UFT Integration & Async Invoice Pipeline',
+    name: 'NuBi to UFT Integration & Async Invoice Pipeline',
     year: 'Nov 2022 - Nov 2026',
     type: 'company',
     context: 'Evermos',
     description:
-      'Go + PostgreSQL service ingesting off-app business spreadsheets (up to 70K rows/file) and syncing normalised order data into UFT, redesigned onto an async AWS SNS/SQS worker pipeline to eliminate >1-minute HTTP timeouts and OOM restarts.',
+      'Go and PostgreSQL service that ingests off-app business spreadsheets (up to 70K rows per file) and syncs validated orders into UFT. Large uploads used to stall past 1-minute HTTP timeouts and trigger OOM restarts until I moved invoice creation to an async AWS SNS/SQS worker pipeline.',
     points: [
-      'Schema normalisation & decoupling: classifies uploaded spreadsheets by filename, validates mandatory financial fields required by UFT while isolating flexible initiative-specific metadata in NuBi PostgreSQL, and syncs validated orders via upload or background workers.',
-      'Async invoice state machine: replaced blocking synchronous bulk invoice creation with an event-driven AWS SNS/SQS worker pipeline (Pending → Creating → Draft), eliminating >1-minute timeouts and OOM service restarts on up to 70K-row batches.',
-      'Finance visibility: surfaced already-crawled bank mutations directly inside the UFT dashboard so finance verifies manual bank transfers by invoice amount and date without logging into bank portals.',
+      'Schema decoupling: classifies uploaded spreadsheets by filename, checks mandatory UFT financial fields while keeping flexible initiative metadata in NuBi PostgreSQL, and syncs clean orders on upload or in background workers.',
+      'Async state machine: replaced blocking bulk invoice requests with an AWS SNS/SQS worker flow moving through Pending, Creating, and Draft states, eliminating >1-minute timeouts and OOM crashes on 70K-row batches.',
+      'Bank mutation view: surfaced already-crawled bank mutations directly inside UFT so finance can verify manual transfers by amount and date without logging into bank portals.',
     ],
     technologies: ['Golang', 'PostgreSQL', 'AWS SNS', 'AWS SQS', 'REST API'],
   },
@@ -211,11 +211,11 @@ export const portfolioHighlightsData = [
     type: 'company',
     context: 'Evermos',
     description:
-      'Integrated Midtrans and direct bank API transfers for order checkouts, publishing reliable order-paid events over AWS SNS/SQS with Redis support.',
+      'Added Midtrans and direct bank API transfers to checkout, publishing confirmed order-paid events over AWS SNS/SQS with Redis locking.',
     points: [
-      'Midtrans integration: added a new payment method through the Midtrans payment gateway, reusing the existing callback flow.',
-      'Direct bank transfer: built a payment method connecting directly to bank APIs without a gateway to reduce fees, using a configurable cron job to poll bank mutations and match orders by unique order code.',
-      'Event-driven order updates: published validated order-paid notifications reliably over AWS SNS/SQS to the Order Service with Redis caching/locking support.',
+      'Midtrans: wired a new payment option through the existing callback pipeline.',
+      'Direct bank transfer: connected directly to bank APIs without a gateway to cut transaction fees, using a configurable cron job to poll bank mutations and match payments by unique order code.',
+      'Order events: published validated order-paid messages to the Order Service over AWS SNS/SQS backed by Redis.',
     ],
     technologies: ['Golang', 'Midtrans', 'Bank API', 'Cron Jobs', 'AWS SNS', 'AWS SQS', 'Redis'],
   },
@@ -225,7 +225,7 @@ export const portfolioHighlightsData = [
     type: 'company',
     context: 'Evermos',
     description:
-      'Maintained Go + GraphQL product-search endpoints backed by Elasticsearch and implemented keyword typo/search correction, helping users reach relevant catalog results from misspelled queries instead of hitting zero-result dead ends.',
+      'Maintained Go and GraphQL product-search endpoints backed by Elasticsearch. Misspelled searches used to return empty catalog pages, so I added keyword typo correction to surface relevant products instead.',
     technologies: ['Golang', 'GraphQL'],
   },
 ];
@@ -243,7 +243,7 @@ export const portfolioProjectsData = [
     type: 'independent',
     context: 'Freelance • PT Peroksida Indonesia Pratama',
     description:
-      'Industrial maintenance management platform covering preventive & corrective work orders, equipment BOM & runtime tracking, multi-step approval workflows, purchase requisitions, SLA analytics, and role-based access control.',
+      'Industrial maintenance web app built for factory operations, covering preventive and corrective work orders, equipment BOM and runtime logs, multi-step approvals, purchase requisitions, SLA reports, and role-based access.',
     technologies: ['Laravel', 'ReactJS', 'TypeScript', 'TailwindCSS', 'MySQL'],
   },
   {
@@ -252,7 +252,7 @@ export const portfolioProjectsData = [
     type: 'independent',
     context: 'Freelance • Joinan',
     description:
-      'Modular backend API and back-office microservices for a securities crowdfunding investment platform, handling investor onboarding, KYC verification, issuer campaign management, transaction processing, and automated reporting.',
+      'Backend APIs and back-office services for a securities crowdfunding platform: investor onboarding, KYC checks, issuer campaign workflows, transaction processing, and scheduled reporting.',
     technologies: ['Laravel', 'MySQL', 'Redis', 'AWS S3', 'REST API'],
   },
   {
@@ -262,7 +262,7 @@ export const portfolioProjectsData = [
     context: 'Freelance Project',
     thumbnail: 'assets/portfolio/2021-snapinn.jpg',
     description:
-      'A modern property listing platform connecting real estate agents with prospective buyers.',
+      'Property listing web app built for real estate agents to publish inventory and connect with buyers.',
     technologies: ['Laravel', 'TailwindCSS', 'MySQL'],
   },
   {
@@ -272,7 +272,7 @@ export const portfolioProjectsData = [
     context: 'Halosis',
     thumbnail: 'assets/portfolio/2021-retail.jpg',
     description:
-      'Back-office content and inventory management platform for online retail storefronts.',
+      'Back-office content and inventory admin panel supporting Halosis online retail storefronts.',
     technologies: ['Yii', 'TailwindCSS', 'MySQL'],
   },
   {
@@ -282,7 +282,7 @@ export const portfolioProjectsData = [
     context: 'Halosis',
     thumbnail: 'assets/portfolio/2021-central.jpg',
     description:
-      'Multi-tenant e-commerce platform (halosis.co.id) for mid-to-upper-tier businesses featuring self-service merchant storefront onboarding (replacing manual admin/CS provisioning), customizable themes modernised from Bootstrap to TailwindCSS on Laravel Blade, unified product/order/checkout/shipping flows, subdomain/custom-domain routing, Xendit payments, and Biteship multi-courier logistics.',
+      'Multi-tenant e-commerce builder (halosis.co.id) for mid-to-upper-tier businesses with shared product, order, checkout, and shipping flows plus subdomain or custom-domain routing. Built self-service merchant onboarding to replace manual admin/CS setup, swapped Bootstrap for TailwindCSS inside Laravel Blade for custom themes, and integrated Xendit payments and Biteship shipping.',
     technologies: ['Laravel', 'TailwindCSS', 'Bootstrap', 'MySQL'],
   },
   {
@@ -292,7 +292,7 @@ export const portfolioProjectsData = [
     context: 'Freelance Project',
     thumbnail: 'assets/portfolio/2020-akansah.jpg',
     description:
-      'Interactive digital wedding invitation and RSVP management platform.',
+      'Digital wedding invitation builder with guest RSVP tracking and customizable themes.',
     technologies: ['Laravel', 'TailwindCSS', 'Bootstrap', 'MySQL'],
   },
   {
@@ -302,7 +302,7 @@ export const portfolioProjectsData = [
     context: 'PT BIJB (Kertajati Airport)',
     thumbnail: 'assets/portfolio/2020-aod.jpg',
     description:
-      'Executive real-time dashboard monitoring flight operations and daily metrics at Kertajati International Airport.',
+      'Executive operations dashboard tracking daily flight activity and airport metrics at Kertajati International Airport.',
     technologies: ['CodeIgniter', 'Bootstrap', 'MySQL'],
   },
   {
@@ -312,7 +312,7 @@ export const portfolioProjectsData = [
     context: 'PT BIJB (Kertajati Airport)',
     thumbnail: 'assets/portfolio/2019-eproc.jpg',
     description:
-      'End-to-end digital procurement portal for vendor registration, tendering, and contract workflows.',
+      'Web portal for vendor registration, tender submissions, and procurement contract tracking.',
     technologies: ['CodeIgniter', 'Bootstrap', 'MySQL'],
   },
   {
@@ -322,7 +322,7 @@ export const portfolioProjectsData = [
     context: 'PT BIJB (Kertajati Airport)',
     thumbnail: 'assets/portfolio/2018-acs.jpg',
     description:
-      'Security clearance and airport pass issuance platform for restricted operational zones.',
+      'Airport security clearance and pass issuance app for restricted operational zones.',
     technologies: ['CodeIgniter', 'Bootstrap', 'MySQL'],
   },
   {
@@ -332,7 +332,7 @@ export const portfolioProjectsData = [
     context: 'PT BIJB (Kertajati Airport)',
     thumbnail: 'assets/portfolio/2017-bis.jpg',
     description:
-      'Integrated enterprise resource system streamlining internal corporate workflows and approvals.',
+      'Internal company web system handling corporate workflows and multi-level approvals.',
     technologies: ['CodeIgniter', 'Bootstrap', 'MySQL'],
   },
   {
@@ -342,7 +342,7 @@ export const portfolioProjectsData = [
     context: 'Pusat Teknologi Instrumentasi & Otomasi ITB',
     thumbnail: 'assets/portfolio/2016-eqa.jpg',
     description:
-      'Academic accreditation tracking and continuous quality assurance monitoring platform.',
+      'Web application built at ITB for academic accreditation records and quality assurance reviews.',
     technologies: ['CodeIgniter', 'Bootstrap', 'MySQL'],
   },
 ];
