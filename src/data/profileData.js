@@ -5,8 +5,8 @@ export const profileData = {
   location: 'Bandung, Indonesia • Open to Relocation: New Zealand (Auckland preferred, all NZ regions), Japan & Germany',
   visaNote: 'Open to NZ Accredited Employers (Tier 1 Green List), Japan Engineer Visa & Germany EU Blue Card',
   avatar: './assets/img/rai.jpg',
-  resumeUrl: './file/Rai_Raksa_Backend_Engineer_CV.pdf',
-  coverLetterUrl: './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf',
+  resumeUrl: './file/Rai_Raksa_Backend_Engineer_CV.pdf?v=20270102',
+  coverLetterUrl: './file/Rai_Raksa_Backend_Engineer_Cover_Letter.pdf?v=20270102',
   bio: [
     "Software Engineer with 4+ years as a Backend Engineer (Golang) and 9+ years in software engineering, building idiomatic Go backend services on AWS (SNS, SQS, S3), PostgreSQL, MySQL, and Redis. Based in Bandung, Indonesia (BSc in Informatics Engineering, Widyatama University) and open to relocating to New Zealand (Auckland preferred, open to all NZ regions, Tier 1 Green List pathway), Japan (Engineer visa sponsorship), or Germany (EU Blue Card sponsorship).",
     'Proven track record in payment integrations, event-driven transaction processing, and automated financial reconciliation across e-commerce, fintech/crowdfunding, and aviation operations—including building Evermos’s Settlement Reconciliation Service from scratch to cut manual finance reconciliation from a full day to under 1 hour. A pragmatic engineer who prefers clean, lightweight Go architectures over heavy frameworks, backed by full-stack experience in TypeScript, ReactJS, Next.js, and Laravel alongside AI-assisted development tools (Claude Code, Antigravity).',
